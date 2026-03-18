@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.env.local
+*.tgz
+out/
+test-original.jpg
+test-removed.png

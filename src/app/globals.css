@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
